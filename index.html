@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="th" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก — AniVerse TH เว็บไซต์แนะนำอนิเมะ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C3AED',
+        'light-on-primary-container': '#EDE0FF',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2170E4',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#7D3D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A15100',
+        'light-on-tertiary-container': '#FFE0CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E4',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FD',
+        'light-surface-container': '#EDEDF8',
+        'light-surface-container-high': '#E7E7F2',
+        'light-surface-container-highest': '#E2E2EC',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#E9DEF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7487',
+        'light-outline-variant': '#CCC3D8',
+        'light-inverse-surface': '#2E3038',
+        'light-inverse-on-surface': '#F0F0FA',
+        'light-inverse-primary': '#D2BBFF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#D2BBFF',
+        'dark-on-primary': '#3F008E',
+        'dark-primary-container': '#7C3AED',
+        'dark-on-primary-container': '#EDE0FF',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#FFB784',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#A15100',
+        'dark-on-tertiary-container': '#FFE0CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131A',
+        'dark-on-background': '#E2E2EC',
+        'dark-surface': '#11131A',
+        'dark-surface-dim': '#11131A',
+        'dark-surface-bright': '#373941',
+        'dark-surface-container-lowest': '#0C0E15',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A31',
+        'dark-surface-container-highest': '#33343C',
+        'dark-on-surface': '#E2E2EC',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D8',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E2E2EC',
+        'dark-inverse-on-surface': '#2E3038',
+        'dark-inverse-primary': '#732EE4',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans Thai"', 'sans-serif'],
+        'headline': ['"Noto Sans Thai"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-focus': '350ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-focus': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-focus': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Anime Card Focus Hover & Mobile Tap Effect */
+    .anime-card-grid {
+      position: relative;
+    }
+    .anime-card {
+      position: relative;
+      z-index: 1;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .anime-dim-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(12, 14, 21, 0.58);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 20;
+      border-radius: inherit;
+    }
+    .anime-card-grid:has(.anime-card:hover) .anime-card:not(:hover),
+    .anime-card-grid.has-selected .anime-card:not(.is-selected) {
+      filter: grayscale(85%) brightness(0.72);
+    }
+    .anime-card-grid:has(.anime-card:hover) .anime-card:not(:hover) .anime-dim-overlay,
+    .anime-card-grid.has-selected .anime-card:not(.is-selected) .anime-dim-overlay {
+      opacity: 1;
+    }
+    .anime-card:hover,
+    .anime-card.is-selected {
+      transform: scale(1.12);
+      z-index: 30;
+      filter: saturate(1.15) brightness(1.06);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.75), 0 0 0 2px rgba(210, 187, 255, 0.7);
+    }
+  </style>
+</head>
+<body class="bg-dark-surface-container-lowest text-dark-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Navbar -->
+  <header class="sticky top-0 z-50 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 group">
+        <span class="w-9 h-9 rounded-md bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center border border-dark-primary/40">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M6 6v14M18 6v14M3 10h18M9 10v10M15 10v10" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-dark-on-surface leading-none" data-design-text-token="title-md">AniVerse TH</span>
+          <span class="font-label text-label-sm text-dark-primary leading-tight" data-design-text-token="label-sm">アニバース</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="เมนูหลัก" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="index.html" class="font-label text-label-lg text-dark-primary border-b-2 border-dark-primary py-1" data-design-text-token="label-lg">หน้าแรก</a>
+        <div class="relative group">
+          <a href="p3.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span>หมวดหมู่อนิเมะ</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:grid grid-cols-2 gap-gutter-xs absolute left-0 top-full pt-2 w-80 z-50">
+            <div class="col-span-2 grid grid-cols-2 gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-high border border-dark-outline-variant shadow-xl">
+              <a href="p3.html?cat=action" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">แอ็กชัน (Action)</a>
+              <a href="p3.html?cat=romance" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">โรแมนติก (Romance)</a>
+              <a href="p3.html?cat=comedy" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">ตลก (Comedy)</a>
+              <a href="p3.html?cat=fantasy" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">แฟนตาซี (Fantasy)</a>
+              <a href="p3.html?cat=adventure" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">ผจญภัย (Adventure)</a>
+              <a href="p3.html?cat=horror" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">สยองขวัญ (Horror)</a>
+              <a href="p3.html?cat=drama" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">ดราม่า (Drama)</a>
+              <a href="p3.html?cat=slice" class="px-gutter-sm py-gutter-xs rounded hover:bg-dark-primary-container hover:text-dark-on-primary-container font-body text-body-md">ชีวิตประจำวัน (Slice of Life)</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Search + Mobile Toggle -->
+      <div class="flex items-center gap-gutter-sm flex-1 md:flex-initial justify-end max-w-sm">
+        <form action="p3.html" method="get" class="relative w-full md:w-72">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-full">
+            <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">ค้นหาอนิเมะ</span>
+            <span class="material-symbols-outlined absolute left-3 text-dark-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="nav-search-input" name="q" type="search" placeholder="ค้นหาอนิเมะ..." autocomplete="off" class="w-full rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant pl-10 pr-gutter-md py-1.5 font-body text-body-md focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          </label>
+          <div id="nav-search-results" hidden class="absolute right-0 left-0 top-full mt-2 rounded-md bg-dark-surface-container-high border border-dark-outline-variant shadow-2xl max-h-80 overflow-y-auto z-50 p-gutter-xs"></div>
+        </form>
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="เปิดเมนู" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" hidden class="md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="index.html" class="font-label text-label-lg text-dark-primary py-1" data-design-text-token="label-lg">หน้าแรก</a>
+        <a href="p3.html" class="font-label text-label-lg text-dark-on-surface py-1" data-design-text-token="label-lg">หมวดหมู่อนิเมะทั้งหมด</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-dark-outline-variant">
+      <div class="relative min-h-[460px] sm:min-h-[520px] flex items-center">
+        <img src="images/hero_featured_anime.jpg" alt="Solo Leveling อนิเมะเด่นประจำเว็บไซต์" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest via-dark-surface-container-lowest/85 to-dark-surface-container-lowest/25"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest via-transparent to-transparent"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md sm:px-gutter-lg py-gutter-xl">
+          <div class="max-w-xl flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">อนิเมะเด่นประจำสัปดาห์ • おすすめ</span>
+              </span>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">8.9</span>
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance notranslate" translate="no" data-design-text-token="display-lg">
+              Solo Leveling
+            </h1>
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              จากฮันเตอร์แรงก์ E ที่อ่อนแอที่สุด สู่การตื่นรู้ด้วยระบบปริศนาที่ทำให้เขาอัปเลเวลได้เพียงคนเดียวในโลกแห่งดันเจียน
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="p2.html?id=solo-leveling" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">ดูรายละเอียดอนิเมะ</span>
+              </a>
+              <a href="p3.html?cat=action" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-dark-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">สำรวจหมวดแอ็กชัน</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Genre Jump Bar -->
+    <section class="border-b border-dark-outline-variant bg-dark-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex items-center gap-gutter-sm overflow-x-auto">
+        <span class="font-label text-label-sm text-dark-on-surface-variant shrink-0 mr-1" data-design-text-token="label-sm">หมวดหมู่:</span>
+        <a href="#cat-action" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">แอ็กชัน</a>
+        <a href="#cat-romance" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">โรแมนติก</a>
+        <a href="#cat-comedy" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">ตลก</a>
+        <a href="#cat-fantasy" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">แฟนตาซี</a>
+        <a href="#cat-adventure" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">ผจญภัย</a>
+        <a href="#cat-horror" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">สยองขวัญ</a>
+        <a href="#cat-drama" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">ดราม่า</a>
+        <a href="#cat-slice" class="shrink-0 px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">ชีวิตประจำวัน</a>
+      </div>
+    </section>
+
+    <!-- 8 Category Sections Rendered Dynamically -->
+    <div id="categories-container" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col gap-section"></div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-dark-outline-variant bg-dark-surface-container-low mt-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">AniVerse TH • アニバース</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+          คลังแนะนำอนิเมะภาษาไทย ครบ 8 หมวดหมู่ 80 เรื่องคัดสรรสำหรับคนรักอนิเมะ
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <a href="index.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary">หน้าแรก</a>
+        <a href="p3.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary">หมวดหมู่อนิเมะ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const CATEGORIES = [
+      { key: 'action', th: 'แอ็กชัน', en: 'Action', jp: 'アクション' },
+      { key: 'romance', th: 'โรแมนติก', en: 'Romance', jp: 'ロマンス' },
+      { key: 'comedy', th: 'ตลก', en: 'Comedy', jp: 'コメディ' },
+      { key: 'fantasy', th: 'แฟนตาซี', en: 'Fantasy', jp: 'ファンタジー' },
+      { key: 'adventure', th: 'ผจญภัย', en: 'Adventure', jp: '冒険' },
+      { key: 'horror', th: 'สยองขวัญ', en: 'Horror', jp: 'ホラー' },
+      { key: 'drama', th: 'ดราม่า', en: 'Drama', jp: 'ドラマ' },
+      { key: 'slice', th: 'ชีวิตประจำวัน', en: 'Slice of Life', jp: '日常' }
+    ];
+
+    const ANIME_DATA = [
+      // Action (10)
+      { id: 'solo-leveling', cat: 'action', th: 'โซโล่ เลเวลลิ่ง', en: 'Solo Leveling', keywords: 'โซโล เลเวลลิง', score: '8.9', year: 2024, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_action_1.jpg', desc: 'ฮันเตอร์แรงก์ E ที่ได้รับระบบอัปเลเวลปริศนาและก้าวสู่จุดสูงสุด' },
+      { id: 'jujutsu-kaisen', cat: 'action', th: 'มหาเวทย์ผนึกมาร', en: 'Jujutsu Kaisen', score: '8.8', year: 2020, ep: '47 ตอน', status: 'กำลังฉาย', img: 'cover_action_2.jpg', desc: 'เด็กหนุ่มผู้กลืนนิ้วคำสาปต้องเข้าสู่โรงเรียนไสยเวทเพื่อปัดเป่าวิญญาณร้าย' },
+      { id: 'demon-slayer', cat: 'action', th: 'ดาบพิฆาตอสูร', en: 'Demon Slayer: Kimetsu no Yaiba', score: '8.7', year: 2019, ep: '55 ตอน', status: 'กำลังฉาย', img: 'cover_action_3.jpg', desc: 'ทันจิโร่ออกเดินทางปราบอสูรเพื่อหาทางช่วยน้องสาวให้กลับมาเป็นมนุษย์' },
+      { id: 'attack-on-titan', cat: 'action', th: 'ผ่าพิภพไททัน', en: 'Attack on Titan', score: '9.1', year: 2013, ep: '89 ตอน', status: 'จบแล้ว', img: 'cover_action_4.jpg', desc: 'การต่อสู้เพื่ออิสรภาพของมนุษยชาติหลังกำแพงยักษ์จากเหล่าไททัน' },
+      { id: 'chainsaw-man', cat: 'action', th: 'มนุษย์เลื่อยยนต์', en: 'Chainsaw Man', score: '8.5', year: 2022, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_action_5.jpg', desc: 'เด็นจิรวมร่างกับปีศาจเลื่อยยนต์และเข้าร่วมหน่วยนักล่าปีศาจสุดบ้าคลั่ง' },
+      { id: 'bleach-tybw', cat: 'action', th: 'เทพมรณะ สงครามเลือดพันปี', en: 'Bleach: Thousand-Year Blood War', score: '9.0', year: 2022, ep: '39 ตอน', status: 'กำลังฉาย', img: 'cover_action_6.jpg', desc: 'อิจิโกะและเหล่ายมทูตเผชิญหน้ามหาสงครามครั้งสุดท้ายกับกองทัพควินซี่' },
+      { id: 'my-hero-academia', cat: 'action', th: 'มายฮีโร่ อคาเดเมีย', en: 'My Hero Academia', score: '8.4', year: 2016, ep: '159 ตอน', status: 'กำลังฉาย', img: 'cover_action_7.jpg', desc: 'เด็กหนุ่มไร้อัตลักษณ์ผู้สืบทอดพลังแห่งความหวังเพื่อเป็นฮีโร่อันดับหนึ่ง' },
+      { id: 'kaiju-no-8', cat: 'action', th: 'ไคจูหมายเลข 8', en: 'Kaiju No. 8', score: '8.3', year: 2024, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_action_8.jpg', desc: 'ชายวัยสามสิบที่กลายร่างเป็นไคจูแต่ยังมุ่งมั่นปกป้องเมืองร่วมกับกองกำลัง' },
+      { id: 'sakamoto-days', cat: 'action', th: 'ซาคาโมโตะ เดส์', en: 'Sakamoto Days', score: '8.2', year: 2025, ep: '11 ตอน', status: 'กำลังฉาย', img: 'cover_action_9.jpg', desc: 'อดีตนักฆ่าในตำนานที่ผันตัวมาเป็นเจ้าของร้านสะดวกซื้อแสนอบอุ่น' },
+      { id: 'dandadan', cat: 'action', th: 'ดันดาดัน', en: 'Dandadan', score: '8.6', year: 2024, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_action_10.jpg', desc: 'คู่หูวัยรุ่นที่ต้องร่วมมือกันรับมือทั้งเอเลี่ยนและวิญญาณอาถรรพ์สุดป่วน' },
+
+      // Romance (10)
+      { id: 'your-name', cat: 'romance', th: 'หลับตาฝัน ถึงชื่อเธอ', en: 'Your Name', score: '9.0', year: 2016, ep: 'ภาพยนตร์', status: 'จบแล้ว', img: 'cover_romance_1.jpg', desc: 'เรื่องราวสลับร่างข้ามเวลาของเด็กหนุ่มโตเกียวและเด็กสาวชนบทใต้แสงดาวตก' },
+      { id: 'horimiya', cat: 'romance', th: 'โฮริมิยะ สาวมั่นกับนายมืดมน', en: 'Horimiya', score: '8.3', year: 2021, ep: '26 ตอน', status: 'จบแล้ว', img: 'cover_romance_2.jpg', desc: 'ความรักสุดอบอุ่นของเพื่อนร่วมชั้นที่ต่างมีอีกตัวตนลับซ่อนอยู่' },
+      { id: 'kaguya-sama', cat: 'romance', th: 'สารภาพรักกับคุณคางุยะซะดีๆ', en: 'Kaguya-sama: Love Is War', score: '8.9', year: 2019, ep: '37 ตอน', status: 'จบแล้ว', img: 'cover_romance_3.jpg', desc: 'สงครามจิตวิทยาสุดฮาระหว่างประธานและรองประธานนักเรียนเพื่อให้อีกฝ่ายสารภาพรักก่อน' },
+      { id: 'dangers-in-my-heart', cat: 'romance', th: 'เธอผู้อันตรายต่อใจผม', en: 'The Dangers in My Heart', score: '8.8', year: 2023, ep: '25 ตอน', status: 'จบแล้ว', img: 'cover_romance_4.jpg', desc: 'ความสัมพันธ์ค่อยๆ ก่อตัวระหว่างเด็กหนุ่มเก็บตัวกับสาวสวยประจำห้อง' },
+      { id: 'dress-up-darling', cat: 'romance', th: 'หนุ่มเย็บผ้ากับสาวนักคอสเพลย์', en: 'My Dress-Up Darling', score: '8.4', year: 2022, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_romance_5.jpg', desc: 'ช่างทำตุ๊กตาฮินะขี้อายที่มารับหน้าที่ตัดชุดคอสเพลย์ให้สาวป๊อปสุดสดใส' },
+      { id: 'fruits-basket', cat: 'romance', th: 'เสน่ห์สาวข้าวปั้น', en: 'Fruits Basket', score: '8.9', year: 2019, ep: '63 ตอน', status: 'จบแล้ว', img: 'cover_romance_6.jpg', desc: 'หญิงสาวใจดีที่ก้าวเข้ามาเยียวยาคำสาปสิบสองนักษัตรของตระกูลโซมะ' },
+      { id: 'blue-box', cat: 'romance', th: 'กล่องรักวัยใส', en: 'Blue Box', score: '8.5', year: 2024, ep: '25 ตอน', status: 'กำลังฉาย', img: 'cover_romance_7.jpg', desc: 'ความรักและความฝันในโรงยิมระหว่างนักแบดมินตันหนุ่มและรุ่นพี่นักบาสหญิง' },
+      { id: 'sign-of-affection', cat: 'romance', th: 'ร้อยเรียงรักจากหัวใจ', en: 'A Sign of Affection', score: '8.4', year: 2024, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_romance_8.jpg', desc: 'ความรักอันอ่อนโยนของนักศึกษาสาวผู้บกพร่องทางการได้ยินกับหนุ่มนักเดินทาง' },
+      { id: 'toradora', cat: 'romance', th: 'โทระโดระ! ยัยตัวร้ายกับนายหน้าโหด', en: 'Toradora!', score: '8.2', year: 2008, ep: '25 ตอน', status: 'จบแล้ว', img: 'cover_romance_9.jpg', desc: 'คู่หูต่างขั้วที่ช่วยกันจีบคนที่แอบชอบ จนความรู้สึกเปลี่ยนไปโดยไม่รู้ตัว' },
+      { id: 'weathering-with-you', cat: 'romance', th: 'ฤดูฝัน ฉันมีเธอ', en: 'Weathering With You', score: '8.3', year: 2019, ep: 'ภาพยนตร์', status: 'จบแล้ว', img: 'cover_romance_10.jpg', desc: 'เด็กหนุ่มหนีออกจากบ้านพบกับสาวน้อยผู้มีพลังบันดาลให้ท้องฟ้าแจ่มใส' },
+
+      // Comedy (10)
+      { id: 'spy-x-family', cat: 'comedy', th: 'สปาย x แฟมิลี', en: 'Spy x Family', score: '8.7', year: 2022, ep: '37 ตอน', status: 'กำลังฉาย', img: 'cover_comedy_1.jpg', desc: 'ครอบครัวปลอมๆ ของสายลับ นักฆ่า และหนูน้อยอ่านใจที่ต้องรักษาความลับร่วมกัน' },
+      { id: 'bocchi-the-rock', cat: 'comedy', th: 'บตจิ เดอะ ร็อก!', en: 'Bocchi the Rock!', score: '8.9', year: 2022, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_comedy_2.jpg', desc: 'มือกีตาร์สาวขี้อายสุดขีดที่ต้องขึ้นเวทีไลฟ์เฮาส์ร่วมกับวงดนตรีสุดรั่ว' },
+      { id: 'gintama', cat: 'comedy', th: 'กินทามะ', en: 'Gintama', score: '9.0', year: 2006, ep: '367 ตอน', status: 'จบแล้ว', img: 'cover_comedy_3.jpg', desc: 'ร้านรับจ้างสารพัดยุคเอโดะที่มีทั้งมุกล้อเลียนสุดฮาและฉากดราม่าซึ้งกินใจ' },
+      { id: 'konosuba', cat: 'comedy', th: 'ขอให้โชคดีมีชัยในโลกแฟนตาซี!', en: 'KonoSuba', score: '8.3', year: 2016, ep: '31 ตอน', status: 'จบแล้ว', img: 'cover_comedy_4.jpg', desc: 'ปาร์ตี้ผู้กล้าต่างโลกที่รวมตัวละครสุดเพี้ยนและสร้างแต่ความวายป่วง' },
+      { id: 'mashle', cat: 'comedy', th: 'ศึกโลกเวทมนตร์คนพลังกล้าม', en: 'Mashle: Magic and Muscles', score: '8.0', year: 2023, ep: '24 ตอน', status: 'จบแล้ว', img: 'cover_comedy_5.jpg', desc: 'เด็กหนุ่มไร้เวทมนตร์ที่ใช้กล้ามเนื้อล้วนๆ ฝ่าฟันโรงเรียนเวทมนตร์' },
+      { id: 'saiki-k', cat: 'comedy', th: 'ไซคิ หนุ่มพลังจิตอลเวง', en: 'The Disastrous Life of Saiki K.', score: '8.5', year: 2016, ep: '120 ตอน', status: 'จบแล้ว', img: 'cover_comedy_6.jpg', desc: 'หนุ่มพลังจิตสุดแกร่งที่แค่อยากใช้ชีวิตธรรมดาแต่เพื่อนรอบตัวดันป่วนไม่หยุด' },
+      { id: 'grand-blue', cat: 'comedy', th: 'ก๊วนป่วนชวนบุ๋งบุ๋ง', en: 'Grand Blue', score: '8.5', year: 2018, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_comedy_7.jpg', desc: 'ชีวิตนักศึกษาชมรมดำน้ำที่เต็มไปด้วยปาร์ตี้สุดฮาและหน้าเหวอระดับตำนาน' },
+      { id: 'nichijou', cat: 'comedy', th: 'สามัญขยันรั่ว', en: 'Nichijou', score: '8.5', year: 2011, ep: '26 ตอน', status: 'จบแล้ว', img: 'cover_comedy_8.jpg', desc: 'ชีวิตประจำวันของนักเรียนสาวสุดโอเวอร์ที่เรื่องเล็กน้อยกลายเป็นความฮาอลังการ' },
+      { id: 'househusband', cat: 'comedy', th: 'พ่อบ้านสุดเก๋า', en: 'The Way of the Househusband', score: '7.9', year: 2021, ep: '15 ตอน', status: 'จบแล้ว', img: 'cover_comedy_9.jpg', desc: 'อดีตยากูซ่าผู้โหดเหี้ยมที่หันมาเอาจริงเอาจังกับการทำงานบ้านและลดราคาซูเปอร์' },
+      { id: 'asobi-asobase', cat: 'comedy', th: 'ชมรมสาวรักสนุก', en: 'Asobi Asobase', score: '8.2', year: 2018, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_comedy_10.jpg', desc: 'ชมรมละเล่นของสามสาวมัธยมที่ภาพลักษณ์น่ารักแต่ความฮาบ้าบอเกินคาด' },
+
+      // Fantasy (10)
+      { id: 'frieren', cat: 'fantasy', th: 'คำอธิษฐานในวันที่จากลา', en: "Frieren: Beyond Journey's End", score: '9.3', year: 2023, ep: '28 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_1.jpg', desc: 'การเดินทางครั้งใหม่ของจอมเวทเอลฟ์เพื่อทำความเข้าใจหัวใจของมนุษย์' },
+      { id: 'mushoku-tensei', cat: 'fantasy', th: 'เกิดชาตินี้พี่ต้องเทพ', en: 'Mushoku Tensei: Jobless Reincarnation', score: '8.6', year: 2021, ep: '48 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_2.jpg', desc: 'ชายหนุ่มที่เกิดใหม่ในโลกดาบและเวทมนตร์เพื่อใช้ชีวิตครั้งที่สองอย่างเต็มที่' },
+      { id: 're-zero', cat: 'fantasy', th: 'รีเซทชีวิต ฝ่าวิกฤตต่างโลก', en: 'Re:Zero', score: '8.5', year: 2016, ep: '66 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_3.jpg', desc: 'สุบารุผู้มีพลังย้อนเวลากลับเมื่อตายต้องฝ่าฟันชะตากรรมสุดโหดเพื่อปกป้องคนสำคัญ' },
+      { id: 'tensura', cat: 'fantasy', th: 'เกิดใหม่ทั้งทีก็เป็นสไลม์ไปซะแล้ว', en: 'That Time I Got Reincarnated as a Slime', score: '8.3', year: 2018, ep: '72 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_4.jpg', desc: 'สไลม์ผู้สร้างประเทศแห่งมอนสเตอร์ที่ทุกเผ่าพันธุ์อยู่ร่วมกันอย่างสงบสุข' },
+      { id: 'dungeon-meshi', cat: 'fantasy', th: 'สูตรลับตำรับดันเจียน', en: 'Delicious in Dungeon', score: '8.7', year: 2024, ep: '24 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_5.jpg', desc: 'ปาร์ตี้นักผจญภัยที่ต้องปรุงมอนสเตอร์ในดันเจียนเป็นอาหารเพื่อช่วยเพื่อนที่หายไป' },
+      { id: 'overlord', cat: 'fantasy', th: 'โอเวอร์ลอร์ด จอมมารพิชิตโลก', en: 'Overlord', score: '8.1', year: 2015, ep: '52 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_6.jpg', desc: 'ผู้เล่นเกมออนไลน์ที่ติดอยู่ในร่างจอมมารโครงกระดูกพร้อมข้ารับใช้สุดแกร่ง' },
+      { id: 'black-clover', cat: 'fantasy', th: 'แบล็คโคลเวอร์', en: 'Black Clover', score: '8.2', year: 2017, ep: '170 ตอน', status: 'จบแล้ว', img: 'cover_fantasy_7.jpg', desc: 'เด็กหนุ่มไร้พลังเวทในโลกเวทมนตร์ที่มุ่งมั่นก้าวขึ้นเป็นจักรพรรดิเวทมนตร์' },
+      { id: 'eminence-in-shadow', cat: 'fantasy', th: 'ชีวิตไม่ต้องเด่น ขอแค่เป็นเทพในเงา', en: 'The Eminence in Shadow', score: '8.3', year: 2022, ep: '32 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_8.jpg', desc: 'หนุ่มที่ใฝ่ฝันอยากเป็นผู้บงการเบื้องหลังจนสร้างองค์กรลับขึ้นมาจริงๆ' },
+      { id: 'fate-ubw', cat: 'fantasy', th: 'มหาสงครามจอกศักดิ์สิทธิ์', en: 'Fate/stay night: Unlimited Blade Works', score: '8.4', year: 2014, ep: '26 ตอน', status: 'จบแล้ว', img: 'cover_fantasy_9.jpg', desc: 'สงครามชิงจอกศักดิ์สิทธิ์ของเหล่าจอมเวทและวิญญาณวีรชนในตำนาน' },
+      { id: 'wistoria', cat: 'fantasy', th: 'ตำนานดาบและคทาแห่งวิสตอเรีย', en: 'Wistoria: Wand and Sword', score: '8.1', year: 2024, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_fantasy_10.jpg', desc: 'นักดาบหนุ่มผู้ไร้เวทมนตร์ที่ต่อสู้ฝ่าหอคอยเวทมนตร์เพื่อคำสัญญาในวัยเด็ก' },
+
+      // Adventure (10)
+      { id: 'one-piece', cat: 'adventure', th: 'วันพีซ', en: 'One Piece', score: '9.0', year: 1999, ep: '1100+ ตอน', status: 'กำลังฉาย', img: 'cover_adventure_1.jpg', desc: 'ลูฟี่และกลุ่มหมวกฟางออกเดินเรือสู่แกรนด์ไลน์เพื่อตามหาสมบัติวันพีซ' },
+      { id: 'hunter-x-hunter', cat: 'adventure', th: 'ฮันเตอร์ x ฮันเตอร์', en: 'Hunter x Hunter', score: '9.1', year: 2011, ep: '148 ตอน', status: 'จบแล้ว', img: 'cover_adventure_2.jpg', desc: 'กอร์นออกเดินทางสอบฮันเตอร์และผจญภัยทั่วโลกเพื่อตามหาพ่อที่หายตัวไป' },
+      { id: 'fmab', cat: 'adventure', th: 'แขนกล คนแปรธาตุ', en: 'Fullmetal Alchemist: Brotherhood', score: '9.2', year: 2009, ep: '64 ตอน', status: 'จบแล้ว', img: 'cover_adventure_3.jpg', desc: 'สองพี่น้องนักเล่นแร่แปรธาตุออกตามหาศิลานักปราชญ์เพื่อทวงคืนร่างกายที่สูญเสีย' },
+      { id: 'made-in-abyss', cat: 'adventure', th: 'ผ่าเหวนรก', en: 'Made in Abyss', score: '8.7', year: 2017, ep: '37 ตอน', status: 'กำลังฉาย', img: 'cover_adventure_4.jpg', desc: 'เด็กสาวและหุ่นยนต์หนุ่มดำดิ่งสู่หลุมยักษ์ลึกลับที่เต็มไปด้วยอันตรายและความงาม' },
+      { id: 'vinland-saga', cat: 'adventure', th: 'สงครามคนทมิฬ', en: 'Vinland Saga', score: '8.8', year: 2019, ep: '48 ตอน', status: 'กำลังฉาย', img: 'cover_adventure_5.jpg', desc: 'การเดินทางจากนักรบไวกิ้งผู้กระหายแค้นสู่การตามหาดินแดนแห่งสันติภาพ' },
+      { id: 'dr-stone', cat: 'adventure', th: 'ด็อกเตอร์สโตน', en: 'Dr. STONE', score: '8.4', year: 2019, ep: '57 ตอน', status: 'กำลังฉาย', img: 'cover_adventure_6.jpg', desc: 'อัจฉริยะวิทยาศาสตร์ตื่นขึ้นในยุคหินและสร้างอารยธรรมมนุษย์ขึ้นมาใหม่อีกครั้ง' },
+      { id: 'shangri-la', cat: 'adventure', th: 'แชงกรีล่า ฟรอนเทียร์', en: 'Shangri-La Frontier', score: '8.3', year: 2023, ep: '50 ตอน', status: 'กำลังฉาย', img: 'cover_adventure_7.jpg', desc: 'เซียนเกมกากหันมาท้าทายเกม VR ฟอร์มยักษ์ระดับเทพที่เต็มไปด้วยบอสปริศนา' },
+      { id: 'spirited-away', cat: 'adventure', th: 'มิติวิญญาณมหัศจรรย์', en: 'Spirited Away', score: '8.9', year: 2001, ep: 'ภาพยนตร์', status: 'จบแล้ว', img: 'cover_adventure_8.jpg', desc: 'เด็กหญิงหลงเข้าไปในโลกเทพเจ้าและต้องทำงานในโรงอาบน้ำเพื่อช่วยพ่อแม่' },
+      { id: 'magi', cat: 'adventure', th: 'เมไจ อาละดินผจญภัย', en: 'Magi: The Labyrinth of Magic', score: '8.1', year: 2012, ep: '50 ตอน', status: 'จบแล้ว', img: 'cover_adventure_9.jpg', desc: 'อาละดินและอาลีบาบาตะลุยดันเจียนลึกลับกลางทะเลทรายเพื่อพิชิตพลังจินน์' },
+      { id: 'golden-kamuy', cat: 'adventure', th: 'โกลเดนคามุย', en: 'Golden Kamuy', score: '8.4', year: 2018, ep: '49 ตอน', status: 'กำลังฉาย', img: 'cover_adventure_10.jpg', desc: 'อดีตทหารผ่านศึกและเด็กสาวชาวไอนุออกตามหาทองคำที่ซ่อนไว้ในฮอกไกโด' },
+
+      // Horror (10)
+      { id: 'another', cat: 'horror', th: 'อนาเธอร์', en: 'Another', score: '7.8', year: 2012, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_horror_1.jpg', desc: 'คำสาปมรณะในห้องเรียน ม.3 ห้อง 3 ที่นักเรียนต้องหาตัวคนตายที่ปะปนอยู่' },
+      { id: 'junji-ito', cat: 'horror', th: 'คลังสยอง จุนจิ อิโต้', en: 'Junji Ito Maniac', score: '7.4', year: 2023, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_horror_2.jpg', desc: 'รวมเรื่องสั้นสยองขวัญสุดวิปลาสจากลายเส้นระดับตำนานของ จุนจิ อิโต้' },
+      { id: 'mieruko-chan', cat: 'horror', th: 'มิเอรุโกะจัง ใครว่าหนูเห็นผี', en: 'Mieruko-chan', score: '7.6', year: 2021, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_horror_3.jpg', desc: 'เด็กสาวที่มองเห็นวิญญาณสุดสยองแต่ต้องแกล้งทำเป็นมองไม่เห็นเพื่อเอาตัวรอด' },
+      { id: 'higurashi', cat: 'horror', th: 'แว่วเสียงเรไร', en: 'Higurashi: When They Cry', score: '8.0', year: 2006, ep: '50 ตอน', status: 'จบแล้ว', img: 'cover_horror_4.jpg', desc: 'หมู่บ้านชนบทอันเงียบสงบที่เกิดเหตุฆาตกรรมปริศนาซ้ำรอยในเทศกาลวาตานางาชิ' },
+      { id: 'parasyte', cat: 'horror', th: 'ปรสิต เดรัจฉาน', en: 'Parasyte: The Maxim', score: '8.5', year: 2014, ep: '24 ตอน', status: 'จบแล้ว', img: 'cover_horror_5.jpg', desc: 'ปรสิตต่างดาวสิงสู่มือขวาของเด็กหนุ่มและต้องร่วมมือกันต่อสู้กับปรสิตกินคน' },
+      { id: 'tokyo-ghoul', cat: 'horror', th: 'โตเกียวกูล', en: 'Tokyo Ghoul', score: '8.0', year: 2014, ep: '48 ตอน', status: 'จบแล้ว', img: 'cover_horror_6.jpg', desc: 'นักศึกษาหนุ่มที่กลายเป็นครึ่งมนุษย์ครึ่งกูลและต้องดิ้นรนในโลกอันมืดมิด' },
+      { id: 'dark-gathering', cat: 'horror', th: 'ดาร์ก แกเธอริง', en: 'Dark Gathering', score: '8.1', year: 2023, ep: '25 ตอน', status: 'จบแล้ว', img: 'cover_horror_7.jpg', desc: 'เด็กหญิงอัจฉริยะไล่จับวิญญาณอาฆาตระดับเฮี้ยนมาฝึกฝนเพื่อปราบวิญญาณร้าย' },
+      { id: 'summertime-rendering', cat: 'horror', th: 'ปริศนาบ้านเก่า เงามรณะ', en: 'Summer Time Rendering', score: '8.6', year: 2022, ep: '25 ตอน', status: 'จบแล้ว', img: 'cover_horror_8.jpg', desc: 'การย้อนเวลาไขปริศนาสิ่งมีชีวิตเงาที่คอยฆ่าและสวมรอยเป็นชาวเกาะ' },
+      { id: 'shiki', cat: 'horror', th: 'ศพปีศาจ', en: 'Shiki', score: '7.9', year: 2010, ep: '22 ตอน', status: 'จบแล้ว', img: 'cover_horror_9.jpg', desc: 'หมู่บ้านปิดตายที่ชาวบ้านทยอยเสียชีวิตอย่างลึกลับหลังครอบครัวปริศนาย้ายเข้ามา' },
+      { id: 'ghost-hunt', cat: 'horror', th: 'ปริศนานักล่าผี', en: 'Ghost Hunt', score: '7.8', year: 2006, ep: '25 ตอน', status: 'จบแล้ว', img: 'cover_horror_10.jpg', desc: 'ทีมสืบสวนปรากฏการณ์เหนือธรรมชาติที่ไขคดีบ้านผีสิงและคำสาปโบราณ' },
+
+      // Drama (10)
+      { id: 'violet-evergarden', cat: 'drama', th: 'ไวโอเล็ต เอเวอร์การ์เดน', en: 'Violet Evergarden', score: '8.9', year: 2018, ep: '13 ตอน', status: 'จบแล้ว', img: 'cover_drama_1.jpg', desc: 'อดีตทหารสาวรับจ้างเขียนจดหมายเพื่อตามหาความหมายของคำว่า รัก' },
+      { id: 'your-lie-in-april', cat: 'drama', th: 'เพลงรักสองหัวใจ', en: 'Your Lie in April', score: '8.8', year: 2014, ep: '22 ตอน', status: 'จบแล้ว', img: 'cover_drama_2.jpg', desc: 'นักเปียโนหนุ่มที่สูญเสียเสียงดนตรีได้พบกับนักไวโอลินสาวผู้เปลี่ยนโลกของเขา' },
+      { id: 'a-silent-voice', cat: 'drama', th: 'รักไร้เสียง', en: 'A Silent Voice', score: '9.0', year: 2016, ep: 'ภาพยนตร์', status: 'จบแล้ว', img: 'cover_drama_3.jpg', desc: 'เด็กหนุ่มที่เคยกลั่นแกล้งเพื่อนสาวหูหนวกพยายามไถ่บาปและเรียนรู้การให้อภัย' },
+      { id: 'oshi-no-ko', cat: 'drama', th: 'เกิดใหม่เป็นลูกโอชิ', en: 'Oshi no Ko', score: '8.6', year: 2023, ep: '24 ตอน', status: 'กำลังฉาย', img: 'cover_drama_4.jpg', desc: 'เบื้องหลังอันมืดมิดและเจิดจรัสของวงการไอดอลและการแสดงในญี่ปุ่น' },
+      { id: 'anohana', cat: 'drama', th: 'ดอกไม้ มิตรภาพ และความทรงจำ', en: 'Anohana', score: '8.5', year: 2011, ep: '11 ตอน', status: 'จบแล้ว', img: 'cover_drama_5.jpg', desc: 'กลุ่มเพื่อนสมัยเด็กกลับมารวมตัวกันอีกครั้งเพื่อทำตามคำขอของวิญญาณเพื่อนรัก' },
+      { id: 'clannad-after', cat: 'drama', th: 'แคลนนาด อาฟเตอร์ สตอรี', en: 'Clannad: After Story', score: '9.0', year: 2008, ep: '24 ตอน', status: 'จบแล้ว', img: 'cover_drama_6.jpg', desc: 'บทเรียนชีวิตและการสร้างครอบครัวที่ตราตรึงใจและเรียกน้ำตาผู้ชมทั่วโลก' },
+      { id: 'march-comes-in', cat: 'drama', th: 'ตราบวันฟ้าใส', en: 'March Comes in Like a Lion', score: '8.7', year: 2016, ep: '44 ตอน', status: 'จบแล้ว', img: 'cover_drama_7.jpg', desc: 'นักเล่นโชงิอาชีพวัยรุ่นผู้โดดเดี่ยวได้รับการเยียวยาจากสามพี่น้องบ้านคาวาโมโตะ' },
+      { id: 'cyberpunk-edgerunners', cat: 'drama', th: 'ไซเบอร์พังก์ อาชญากรแดนเถื่อน', en: 'Cyberpunk: Edgerunners', score: '8.7', year: 2022, ep: '10 ตอน', status: 'จบแล้ว', img: 'cover_drama_8.jpg', desc: 'เด็กหนุ่มในเมืองไนท์ซิตี้ที่เดิมพันทุกอย่างเพื่อเป็นตำนาน Edgerunner' },
+      { id: 'steins-gate', cat: 'drama', th: 'สไตน์ส;เกต', en: 'Steins;Gate', score: '9.1', year: 2011, ep: '24 ตอน', status: 'จบแล้ว', img: 'cover_drama_9.jpg', desc: 'นักวิทยาศาสตร์เพี้ยนที่บังเอิญสร้างเครื่องส่งข้อความข้ามเวลาจนต้องแลกกับโศกนาฏกรรม' },
+      { id: 'to-your-eternity', cat: 'drama', th: 'แด่เธอผู้เป็นนิรันดร์', en: 'To Your Eternity', score: '8.5', year: 2021, ep: '40 ตอน', status: 'กำลังฉาย', img: 'cover_drama_10.jpg', desc: 'สิ่งมีชีวิตอมตะออกเดินทางเรียนรู้ความสุข ความเศร้า และความเป็นมนุษย์' },
+
+      // Slice of Life (10)
+      { id: 'laid-back-camp', cat: 'slice', th: 'แคมป์สบายสไตล์สาวๆ', en: 'Laid-Back Camp', score: '8.5', year: 2018, ep: '37 ตอน', status: 'กำลังฉาย', img: 'cover_slice_1.jpg', desc: 'ชมรมตั้งแคมป์สุดชิลล์ท่ามกลางธรรมชาติภูเขาไฟฟูจิและมื้ออาหารอุ่นๆ' },
+      { id: 'k-on', cat: 'slice', th: 'เค-อง! ก๊วนดนตรีแป๋วแหวว', en: 'K-On!', score: '8.2', year: 2009, ep: '39 ตอน', status: 'จบแล้ว', img: 'cover_slice_2.jpg', desc: 'สี่สาวชมรมดนตรีเบาๆ ที่เน้นจิบชา กินขนม และซ้อมดนตรีไปพร้อมความทรงจำม.ปลาย' },
+      { id: 'barakamon', cat: 'slice', th: 'บารากะมอน เกาะมีฮา คนมีเฮ', en: 'Barakamon', score: '8.6', year: 2014, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_slice_3.jpg', desc: 'นักเขียนพู่กันหนุ่มหนีความวุ่นวายไปใช้ชีวิตบนเกาะชนบทกับชาวบ้านสุดน่ารัก' },
+      { id: 'natsume', cat: 'slice', th: 'นัตสึเมะกับบันทึกพิศวง', en: "Natsume's Book of Friends", score: '8.8', year: 2008, ep: '86 ตอน', status: 'กำลังฉาย', img: 'cover_slice_4.jpg', desc: 'เด็กหนุ่มผู้มองเห็นภูตผีออกคืนชื่อให้เหล่าวิญญาณในสมุดบันทึกของยาย' },
+      { id: 'skip-and-loafer', cat: 'slice', th: 'จังหวะวัยรุ่น ว้าวุ่นหัวใจ', en: 'Skip and Loafer', score: '8.4', year: 2023, ep: '12 ตอน', status: 'กำลังฉาย', img: 'cover_slice_5.jpg', desc: 'สาวน้อยบ้านนอกผู้สดใสเข้าเรียนต่อในโตเกียวและสร้างมิตรภาพอันแสนอบอุ่น' },
+      { id: 'hyouka', cat: 'slice', th: 'ปริศนาความทรงจำ', en: 'Hyouka', score: '8.3', year: 2012, ep: '22 ตอน', status: 'จบแล้ว', img: 'cover_slice_6.jpg', desc: 'หนุ่มสายประหยัดพลังงานที่ต้องมาช่วยไขปริศนาเล็กๆ ในโรงเรียนกับชมรมวรรณกรรม' },
+      { id: 'non-non-biyori', cat: 'slice', th: 'สาวใสหัวใจบ้านทุ่ง', en: 'Non Non Biyori', score: '8.3', year: 2013, ep: '36 ตอน', status: 'จบแล้ว', img: 'cover_slice_7.jpg', desc: 'ชีวิตเรียบง่ายแสนสงบของเด็กนักเรียนสี่คนที่โรงเรียนชนบทห่างไกล' },
+      { id: 'silver-spoon', cat: 'slice', th: 'ซิลเวอร์สปูน', en: 'Silver Spoon', score: '8.3', year: 2013, ep: '22 ตอน', status: 'จบแล้ว', img: 'cover_slice_8.jpg', desc: 'เด็กหนุ่มเมืองกรุงเข้าเรียนโรงเรียนเกษตรกรรมเพื่อค้นหาเป้าหมายในชีวิต' },
+      { id: 'flying-witch', cat: 'slice', th: 'แม่มดสาวหัวใจกุ๊กกิ๊ก', en: 'Flying Witch', score: '7.8', year: 2016, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_slice_9.jpg', desc: 'แม่มดฝึกหัดย้ายมาอยู่บ้านญาติในอาโอโมริกับชีวิตประจำวันแสนผ่อนคลาย' },
+      { id: 'tanaka-kun', cat: 'slice', th: 'ทานากะคุงจอมเฉื่อย', en: 'Tanaka-kun is Always Listless', score: '8.0', year: 2016, ep: '12 ตอน', status: 'จบแล้ว', img: 'cover_slice_10.jpg', desc: 'เรื่องราวสุดฮาของเด็กหนุ่มผู้รักการนอนและความเฉื่อยชาเป็นชีวิตจิตใจ' }
+    ];
+
+    // Render all 8 category shelves
+    const container = document.getElementById('categories-container');
+    container.innerHTML = CATEGORIES.map(cat => {
+      const items = ANIME_DATA.filter(a => a.cat === cat.key);
+      const cardsHtml = items.map(anime => `
+        <article
+          data-anime-id="${anime.id}"
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="anime-card group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col justify-between cursor-pointer"
+        >
+          <div class="anime-dim-overlay" aria-hidden="true"></div>
+          <a href="p2.html?id=${anime.id}" class="anime-card-link block relative aspect-[3/4] overflow-hidden bg-dark-surface-container-low">
+            <img src="images/${anime.cat}/${anime.img}" alt="${anime.th} (${anime.en})" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/90 via-transparent to-transparent"></div>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute top-2 right-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">${anime.score}</span>
+            </span>
+          </a>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-xs">
+            <div>
+              <a href="p2.html?id=${anime.id}" class="anime-card-link block">
+                <h3 class="font-title text-title-md text-dark-on-surface line-clamp-1 hover:text-dark-primary transition-colors duration-state-change ${anime.th === anime.en ? 'notranslate' : ''}" ${anime.th === anime.en ? 'translate="no"' : ''} data-design-text-token="title-md">${anime.th}</h3>
+              </a>
+              <p class="font-body text-body-md text-dark-on-surface-variant line-clamp-2 mt-1" data-design-text-token="body-md">${anime.desc}</p>
+            </div>
+            <div class="pt-gutter-xs flex items-center justify-between">
+              <a href="p2.html?id=${anime.id}" class="anime-detail-btn inline-flex items-center gap-1 font-label text-label-lg text-dark-primary hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>ดูรายละเอียด</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      return `
+        <section id="cat-${cat.key}" class="scroll-mt-20">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-8 rounded-full bg-dark-primary" aria-hidden="true"></span>
+              <div>
+                <div class="flex items-center gap-gutter-sm">
+                  <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">${cat.en} (${cat.th})</h2>
+                  <span class="font-label text-label-sm text-dark-secondary px-2 py-0.5 rounded bg-dark-surface-container border border-dark-outline-variant" data-design-text-token="label-sm">${cat.jp}</span>
+                </div>
+              </div>
+            </div>
+            <a href="p3.html?cat=${cat.key}" class="inline-flex items-center gap-1 font-label text-label-lg text-dark-secondary hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">
+              <span>ดูทั้งหมด ${items.length} เรื่อง</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </a>
+          </div>
+          <div class="anime-card-grid grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-gutter-md sm:gap-gutter-lg">
+            ${cardsHtml}
+          </div>
+        </section>
+      `;
+    }).join('');
+
+    // Touch / Mobile tap-to-select card focus effect
+    const isTouch = () => window.matchMedia('(hover: none)').matches || navigator.maxTouchPoints > 0;
+    document.addEventListener('click', (e) => {
+      const card = e.target.closest('.anime-card');
+      const grids = document.querySelectorAll('.anime-card-grid');
+
+      if (!card) {
+        grids.forEach(g => g.classList.remove('has-selected'));
+        document.querySelectorAll('.anime-card.is-selected').forEach(c => c.classList.remove('is-selected'));
+        return;
+      }
+
+      if (isTouch() && !card.classList.contains('is-selected') && !e.target.closest('.anime-detail-btn')) {
+        e.preventDefault();
+        grids.forEach(g => g.classList.remove('has-selected'));
+        document.querySelectorAll('.anime-card.is-selected').forEach(c => c.classList.remove('is-selected'));
+        const parentGrid = card.closest('.anime-card-grid');
+        if (parentGrid) parentGrid.classList.add('has-selected');
+        card.classList.add('is-selected');
+      }
+    });
+
+    // Navbar live search
+    const searchInput = document.getElementById('nav-search-input');
+    const searchResults = document.getElementById('nav-search-results');
+
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) {
+        searchResults.hidden = true;
+        searchResults.innerHTML = '';
+        return;
+      }
+      const matches = ANIME_DATA.filter(a => a.th.toLowerCase().includes(q) || a.en.toLowerCase().includes(q) || (a.keywords && a.keywords.toLowerCase().includes(q))).slice(0, 8);
+      if (matches.length === 0) {
+        searchResults.innerHTML = `<div class="p-gutter-md font-body text-body-md text-dark-on-surface-variant">ไม่พบอนิเมะที่ตรงกับ "${searchInput.value}"</div>`;
+      } else {
+        searchResults.innerHTML = matches.map(m => `
+          <a href="p2.html?id=${m.id}" class="flex items-center gap-gutter-sm p-gutter-sm rounded hover:bg-dark-surface-container transition-colors duration-state-change">
+            <img src="images/${m.cat}/${m.img}" alt="${m.th}" class="w-10 h-14 object-cover rounded-sm shrink-0">
+            <div class="min-w-0 flex-1">
+              <div class="font-title text-title-md text-dark-on-surface truncate ${m.th === m.en ? 'notranslate' : ''}" ${m.th === m.en ? 'translate="no"' : ''}>${m.th}</div>
+              <div class="font-body text-label-sm text-dark-on-surface-variant truncate"><span class="notranslate" translate="no">${m.en}</span> • คะแนน ${m.score}</div>
+            </div>
+          </a>
+        `).join('') + `<a href="p3.html?q=${encodeURIComponent(searchInput.value.trim())}" class="block text-center p-gutter-sm font-label text-label-lg text-dark-primary border-t border-dark-outline-variant hover:bg-dark-surface-container">ดูผลการค้นหาทั้งหมด</a>`;
+      }
+      searchResults.hidden = false;
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('#nav-search-input') && !e.target.closest('#nav-search-results')) {
+        searchResults.hidden = true;
+      }
+    });
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      const m = document.getElementById('mobile-menu');
+      m.hidden = !m.hidden;
+    });
+  </script>
+
+
+</body></html>
